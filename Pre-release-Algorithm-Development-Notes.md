@@ -26,7 +26,7 @@ module Algorithm =
         output
 ```
 ---
-##### Syntactical coding errors will not automatically show up the main screen unless you redirect them there (see example below). Always change to the "Concentrator" tab and look at the "Messages" window for errors that have occurred in your algorithm that have not been trapped.
+##### Run-time code logic errors will not automatically show up the main screen unless you redirect them there (see example below). Always change to the "Concentrator" tab and look at the "Messages" window for errors that have occurred in your algorithm that have not been trapped.
 
 ```c#
 using System;
