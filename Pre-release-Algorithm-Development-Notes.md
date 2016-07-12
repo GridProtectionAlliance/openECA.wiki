@@ -26,7 +26,7 @@ module Algorithm =
         output
 ```
 ---
-##### Run-time code logic errors will not automatically show up the main screen unless you redirect them there (see example below). Always change to the "Concentrator" tab and look at the "Messages" window for errors that have occurred in your algorithm that have not been trapped.
+##### For openECA versions less than v0.1.37, run-time code logic errors will not automatically show up the main screen unless you redirect them there (see example below). Always change to the "Concentrator" tab and look at the "Messages" window for errors that have occurred in your algorithm that have not been trapped.
 
 ```c#
 using System;
